@@ -1,0 +1,14 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* custom keyframes and utility classes */
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@layer utilities {
+  .animate-spin-slow {
+    animation: spin-slow 20s linear infinite;
+  }
+}
